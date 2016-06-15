@@ -5,8 +5,6 @@ Re-mutable may be used in one of two ways:
 
 To use re-mutable this way, simply require and call any of the exported functions described below.
 
-`
-
     //typical reducer:
     var update = require("re-mutable");
     
@@ -18,7 +16,6 @@ To use re-mutable this way, simply require and call any of the exported function
                 return update.unset(state, ["some", "path"]);
         }
     };
-`
 
 ***
 
@@ -26,8 +23,6 @@ To use re-mutable this way, simply require and call any of the exported function
 
 To use re-muatble this way, require the module as usual but instead of passing the initial state to each function call,
 pass it to the object itself and chain operation together:
-
-`
 
     //typical reducer:
     var update = require("re-mutable");
@@ -40,7 +35,7 @@ pass it to the object itself and chain operation together:
                 return update(state).unset(["some", "path"]).end();
         }
     };
-`
+
 
 ***
 ## Functions
