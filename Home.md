@@ -2,6 +2,7 @@
 Re-mutable may be used in one of two ways: 
 
 **1) Single operation helper functions:**
+
 To use re-mutable this way, simply require and call any of the exported functions described below.
 `
 //typical reducer:
@@ -19,6 +20,7 @@ module.exports = function (state, action) {
 ***
 
 **2) Multi operation chained statements:**
+
 To use re-muatble this way, require the module as usual but instead of passing the initial state to each function call,
 pass it to the object itself and chain operation together:
 `
