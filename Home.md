@@ -18,7 +18,7 @@ module.exports = function (state, action) {
 `
 ***
 
-**2) Multi operation chained statements **
+**2) Multi operation chained statements:**
 To use re-muatble this way, require the module as usual but instead of passing the initial state to each function call,
 pass it to the object itself and chain operation together:
 `
