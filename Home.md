@@ -4,38 +4,42 @@ Re-mutable may be used in one of two ways:
 **1) Single operation helper functions:**
 
 To use re-mutable this way, simply require and call any of the exported functions described below.
-`
-//typical reducer:
-var update = require("re-mutable");
 
-module.exports = function (state, action) {
-    switch (action.type) {
-        case Actions.Types.ACTION_1:
-            return update.set(state, ["some", "path"], action.value);
-        case Actions.Types.ACTION_2:
-            return update.unset(state, ["some", "path"]);
-    }
-};
 `
+    //typical reducer:
+    var update = require("re-mutable");
+    
+    module.exports = function (state, action) {
+        switch (action.type) {
+            case Actions.Types.ACTION_1:
+                return update.set(state, ["some", "path"], action.value);
+            case Actions.Types.ACTION_2:
+                return update.unset(state, ["some", "path"]);
+        }
+    };
+`
+
 ***
 
 **2) Multi operation chained statements:**
 
 To use re-muatble this way, require the module as usual but instead of passing the initial state to each function call,
 pass it to the object itself and chain operation together:
-`
-//typical reducer:
-var update = require("re-mutable");
 
-module.exports = function (state, action) {
-    switch (action.type) {
-        case Actions.Types.ACTION_1:
-            return update(state).set(["some", "path"], action.value).end();
-        case Actions.Types.ACTION_2:
-            return update(state).unset(["some", "path"]).end();
-    }
-};
 `
+    //typical reducer:
+    var update = require("re-mutable");
+    
+    module.exports = function (state, action) {
+        switch (action.type) {
+            case Actions.Types.ACTION_1:
+                return update(state).set(["some", "path"], action.value).end();
+            case Actions.Types.ACTION_2:
+                return update(state).unset(["some", "path"]).end();
+        }
+    };
+`
+
 ***
 ## Functions
 
